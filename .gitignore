@@ -1,0 +1,18 @@
+# Model files
+*.pkl
+*.pickle
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+.env
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
